@@ -1,0 +1,15 @@
+
+> mcp-ch29-safety-assurance-and-incident-evidence-hub@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /tmp/chapter-frontend-87hUQv
+
+ ✓ src/WorkflowLifecycle.test.tsx (2 tests) 88ms
+ ✓ src/learning.test.tsx (10 tests) 226ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  17:21:15
+   Duration  904ms (environment 42%, tests 21%, transform 16%, setup 11%, import 9%, worker 1%)
+

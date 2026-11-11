@@ -1,0 +1,240 @@
+{
+  "chapter": 29,
+  "title": "Safety Assurance and Incident Evidence Hub",
+  "concept": "Security Governance, Verification, Incident Response and Assurance",
+  "domain": "Aviation Safety",
+  "policy": "Keep humans accountable evidence must be immutable/auditable this PRD is not a certification claim.",
+  "entities": [
+    "Control",
+    "evidence",
+    "incident",
+    "finding",
+    "corrective action",
+    "approval"
+  ],
+  "capabilities": [
+    {
+      "name": "control_evidence_register",
+      "description": "Control evidence register",
+      "server": "primary"
+    },
+    {
+      "name": "incident_timeline",
+      "description": "incident timeline",
+      "server": "primary"
+    },
+    {
+      "name": "corrective_action",
+      "description": "corrective action",
+      "server": "primary"
+    },
+    {
+      "name": "assurance_report",
+      "description": "assurance report",
+      "server": "primary"
+    }
+  ],
+  "servers": [
+    "primary"
+  ],
+  "read_only": false,
+  "workflow": "assurance-review",
+  "records": [
+    {
+      "id": "d34f9930-34ca-44d2-8ce3-9f90d6dd18e2",
+      "workspace": "workspace-east",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Control / synthetic alpha",
+      "kind": "Control",
+      "data": {
+        "controls": [
+          {
+            "name": "Independent review",
+            "owner": "demo-review-team",
+            "present": true
+          },
+          {
+            "name": "Source evidence",
+            "owner": "demo-evidence-team",
+            "present": true
+          }
+        ],
+        "timeline": [
+          {
+            "minute": 25,
+            "event": "Review opened"
+          },
+          {
+            "minute": 50,
+            "event": "Corrective action drafted"
+          }
+        ]
+      }
+    },
+    {
+      "id": "053131ff-7262-412c-9b67-49b701adfac2",
+      "workspace": "workspace-east",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Control / synthetic beta",
+      "kind": "Control",
+      "data": {
+        "controls": [
+          {
+            "name": "Independent review",
+            "owner": "demo-review-team",
+            "present": true
+          },
+          {
+            "name": "Source evidence",
+            "owner": "demo-evidence-team",
+            "present": true
+          }
+        ],
+        "timeline": [
+          {
+            "minute": 25,
+            "event": "Review opened"
+          },
+          {
+            "minute": 50,
+            "event": "Corrective action drafted"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9b940eff-2d78-47fc-88f0-bd9cb535d2fb",
+      "workspace": "workspace-west",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Control / synthetic alpha",
+      "kind": "Control",
+      "data": {
+        "controls": [
+          {
+            "name": "Independent review",
+            "owner": "demo-review-team",
+            "present": true
+          },
+          {
+            "name": "Source evidence",
+            "owner": "demo-evidence-team",
+            "present": true
+          }
+        ],
+        "timeline": [
+          {
+            "minute": 25,
+            "event": "Review opened"
+          },
+          {
+            "minute": 50,
+            "event": "Corrective action drafted"
+          }
+        ]
+      }
+    },
+    {
+      "id": "186388e6-b23c-4938-92d9-8e42b0c99549",
+      "workspace": "workspace-west",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Control / synthetic beta",
+      "kind": "Control",
+      "data": {
+        "controls": [
+          {
+            "name": "Independent review",
+            "owner": "demo-review-team",
+            "present": true
+          },
+          {
+            "name": "Source evidence",
+            "owner": "demo-evidence-team",
+            "present": true
+          }
+        ],
+        "timeline": [
+          {
+            "minute": 25,
+            "event": "Review opened"
+          },
+          {
+            "minute": 50,
+            "event": "Corrective action drafted"
+          }
+        ]
+      }
+    }
+  ],
+  "example_parameters": {},
+  "denied_parameters": null,
+  "parameter_schema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "record_schema": {
+    "type": "object",
+    "properties": {
+      "controls": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "owner": {
+              "type": "string"
+            },
+            "present": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "name",
+            "owner",
+            "present"
+          ]
+        }
+      },
+      "timeline": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "minute": {
+              "type": "integer"
+            },
+            "event": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "minute",
+            "event"
+          ]
+        }
+      }
+    },
+    "required": [
+      "controls",
+      "timeline"
+    ]
+  },
+  "ui_port": 5202,
+  "api_port": 8029,
+  "accent": "#9d4c32",
+  "personas": [
+    "Safety assurance lead",
+    "incident commander",
+    "auditor"
+  ],
+  "limitations": [
+    "Synthetic fixtures only; no external-system operation, professional decision or compliance certification.",
+    "Public local demo identities are not production authentication."
+  ]
+}
